@@ -12,6 +12,7 @@ import { bsciAr } from "./services/bsci";
 import { iso9001 } from "../en/services/iso9001";
 import { iso9001Ar } from "./services/iso9001";
 import { iso45001Ar } from "./services/iso45001";
+import { iso17021Ar } from "./services/iso17021";
 
 /**
  * Arabic dictionary - structurally validated against the English one.
@@ -31,5 +32,6 @@ export const ar: Dictionary = {
     ...iso9001Ar,
     ...iso45001Ar,
     ...iso27001Ar,
+    ...iso17021Ar,
   ],
 };

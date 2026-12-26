@@ -34,15 +34,16 @@ export function LogoMarquee({ heading, seeAllAria }: LogoMarqueeProps) {
             >
               {CLIENT_LOGOS.map((logo) => {
                 const img = (
-                  <Image
-                    src={logo.image}
-                    alt={logo.name}
-                    width={140}
-                    height={72}
-                    loading="lazy"
-                    className="h-15 w-auto object-contain opacity-80 grayscale transition duration-300 hover:opacity-100 hover:grayscale-0 group-hover:[animation-play-state:paused]"
-                    style={{ width: "auto" }}
-                  />
+                  <span className="relative block h-15 w-[140px] shrink-0">
+                    <Image
+                      src={logo.image}
+                      alt={logo.name}
+                      fill
+                      sizes="140px"
+                      loading="lazy"
+                      className="object-contain opacity-80 grayscale transition duration-300 hover:opacity-100 hover:grayscale-0 group-hover:[animation-play-state:paused]"
+                    />
+                  </span>
                 );
                 return logo.website ? (
                   <a

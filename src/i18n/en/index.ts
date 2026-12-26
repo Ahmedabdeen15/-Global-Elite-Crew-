@@ -10,11 +10,12 @@ import { inditex } from "./services/inditex";
 import { bsci } from "./services/bsci";
 import { iso9001 } from "./services/iso9001";
 import { iso45001 } from "./services/iso45001";
+import { iso17021 } from "./services/iso17021";
 
 export const en = {
   common,
   home,
   about,
   contact,
-  services: [...wrap, ...gots, ...sedex, ...inditex, ...bsci,...iso9001, ...iso45001, ...iso27001],
+  services: [...wrap, ...gots, ...sedex, ...inditex, ...bsci, ...iso9001, ...iso45001, ...iso27001, ...iso17021],
 } as const;

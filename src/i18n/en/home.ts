@@ -66,6 +66,7 @@ export const home = {
       "Information Security Management ISO 27001",
       "Testing and Calibration Laboratories ISO/IEC 17025",
       "ISO 17020 - General requirements for the competence of testing and calibration laboratories",
+      "ISO/IEC 17021-1:2015 - Readiness support for management-system certification bodies",
       "Social Accountability SA8000",
       "Inditex",
       "Business Social Compliance Initiative BSCI",
@@ -78,7 +79,7 @@ export const home = {
 
   certificates: {
     title: "Certificates",
-    intro: "We Can Help Your Company to Obtain the Following Certificates",
+    intro: "We can help your company prepare for the following certifications and standards:",
     badgeImage: "/images/iso9001.png",
     badgeImageAlt: "ISO 9001 certificate emblem",
     items: [
@@ -93,6 +94,7 @@ export const home = {
       "ISO 14001 : 2015",
       "ISO 22000 : 2018",
       "ISO 45001 : 2018",
+      "ISO/IEC 17021-1:2015",
     ],
   },
 
