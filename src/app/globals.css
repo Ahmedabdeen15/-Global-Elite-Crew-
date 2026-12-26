@@ -1,0 +1,146 @@
+@import "tailwindcss";
+
+/*
+ * Global Elite Crew brand palette
+ *
+ * Primary Navy ....... #061832
+ * Accent Gold ........ #B08A45
+ * Ink / Charcoal ..... #20242B
+ *
+ * Palette extracted/inspired from the Global Elite Crew logo.
+ */
+
+@theme {
+  /* =========================================================
+   * BRAND — Deep Navy
+   * ========================================================= */
+  --color-brand-50: #f2f5f9;
+  --color-brand-100: #e4eaf1;
+  --color-brand-200: #c5d0df;
+  --color-brand-300: #9eafc4;
+  --color-brand-400: #7187a2;
+  --color-brand-500: #4a6381;
+  --color-brand-600: #304b6b;
+  --color-brand-700: #1c3655;
+  --color-brand-800: #102947;
+  --color-brand-900: #081d38;
+  --color-brand-950: #041225;
+
+  /* =========================================================
+   * ACCENT — Luxury Gold
+   * ========================================================= */
+  --color-accent-50: #fcfaf5;
+  --color-accent-100: #f5eedf;
+  --color-accent-200: #eadcbd;
+  --color-accent-300: #dbc492;
+  --color-accent-400: #c9a968;
+  --color-accent-500: #b08a45;
+  --color-accent-600: #987335;
+  --color-accent-700: #795a2d;
+  --color-accent-800: #604724;
+  --color-accent-900: #49361e;
+  --color-accent-950: #2a1f12;
+
+  /* =========================================================
+   * INK — Neutral / Charcoal
+   * ========================================================= */
+  --color-ink-50: #f8f8f7;
+  --color-ink-100: #f0f0ef;
+  --color-ink-200: #dededc;
+  --color-ink-300: #c3c3c0;
+  --color-ink-400: #999997;
+  --color-ink-500: #737371;
+  --color-ink-600: #595957;
+  --color-ink-700: #41413f;
+  --color-ink-800: #30302f;
+  --color-ink-900: #20201f;
+  --color-ink-950: #111111;
+
+  /* Signature curved-bottom pill from the legacy navbar */
+  --radius-nav-pill: 0 0 10rem 10rem;
+
+  /* Fonts are injected by next/font */
+  --font-sans: var(--font-montserrat), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-outfit), var(--font-montserrat), ui-sans-serif,
+    system-ui, sans-serif;
+}
+
+/* Arabic typography */
+html[dir="rtl"] body {
+  font-family: var(--font-cairo), "Geeza Pro", "Nadeem", "Al Bayan",
+    ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  box-sizing: border-box;
+  font-size: 100%;
+}
+
+@media (min-width: 1920px) {
+  html {
+    font-size: 112.5%;
+  }
+}
+
+@media (min-width: 2560px) {
+  html {
+    font-size: 125%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: inherit;
+}
+
+body {
+  margin: 0;
+}
+
+/*
+ * Client-logo marquee
+ */
+@keyframes marquee-scroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.marquee-track {
+  animation: marquee-scroll 38s linear infinite;
+}
+
+[dir="rtl"] .marquee-track {
+  animation-direction: reverse;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track {
+    animation: none;
+  }
+}
+
+/*
+ * Selection
+ */
+::selection {
+  background-color: var(--color-accent-500);
+  color: #ffffff;
+}
