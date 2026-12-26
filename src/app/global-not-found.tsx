@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 
 import { SiteHeader } from "@/components/site-header";
+import { SiteFooter } from "@/components/site-footer";
 import { NotFoundContent } from "@/components/not-found-content";
-import { localizedPath, sitePaths } from "@/i18n/config";
+import { sitePaths } from "@/i18n/config";
 import { en } from "@/i18n/en";
 
 import { cairo, montserrat, outfit } from "./fonts";
@@ -41,48 +41,13 @@ export default function GlobalNotFound() {
         <main id="main-content" className="grow">
           <NotFoundContent />
         </main>
-        <footer className="border-t border-brand-200 bg-white">
-          <div className="mx-auto flex max-w-6xl flex-col gap-5 px-6 py-6 md:flex-row md:items-center md:justify-between md:px-8">
-            <div className="flex flex-col gap-2">
-              <p className="font-semibold text-brand-800">
-                {common.footer.brandLine1} {common.footer.brandLine2}
-              </p>
-              <div className="flex flex-wrap gap-x-4 gap-y-2 text-sm text-ink-600">
-                {common.footer.phones.map((phone) => (
-                  <span key={phone}>{phone}</span>
-                ))}
-                <a
-                  href={`mailto:${common.footer.email}`}
-                  className="underline-offset-4 hover:text-brand-700 hover:underline"
-                >
-                  {common.footer.email}
-                </a>
-              </div>
-            </div>
-            <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-ink-600">
-              <nav aria-label={common.footer.relatedLinksHeading}>
-                <ul className="flex flex-wrap gap-x-5 gap-y-2">
-                  {common.nav.links
-                    .filter((link) => link.href !== sitePaths.contactUs)
-                    .map((link) => (
-                      <li key={link.href}>
-                        <Link
-                          href={localizedPath("en", link.href)}
-                          className="hover:text-brand-700"
-                        >
-                          {link.label}
-                        </Link>
-                      </li>
-                    ))}
-                </ul>
-              </nav>
-              <p>
-                {common.footer.copyrightPrefix} {new Date().getFullYear()} ·{" "}
-                {common.footer.rightsReserved}
-              </p>
-            </div>
-          </div>
-        </footer>
+        <SiteFooter
+          locale="en"
+          copy={common.footer}
+          relatedLinks={common.nav.links.filter(
+            (link) => link.href !== sitePaths.contactUs,
+          )}
+        />
       </body>
     </html>
   );
