@@ -13,10 +13,10 @@ You are welcome to crawl every page of this site — see robots.txt which explic
 
 ## Pages
 
-- [Home](https://globalelitecrew.com/en): company overview, mission/values/vision, supported management systems, certificate list, client roster.
-- [About](https://globalelitecrew.com/en/about): company background, QMS definition (ISO 9001:2015), TQM assessment methodology, competitive advantages, quality culture principles.
-- [Services](https://globalelitecrew.com/en/services): detailed preparation services - ISO 27020:2019 orthodontic devices, ISO/IEC 27001 ISMS, ISO/IEC 17020 inspection bodies accreditation, WRAP certification, GOTS organic textiles, SEDEX exam prep, Inditex audit prep, BSCI exam prep.
-- [Contact](https://globalelitecrew.com/en/contact-us): contact form, phone numbers, office address, map.
+- [Home](https://www.globalelitecrew.com/en): company overview, mission/values/vision, supported management systems, certificate list, client roster.
+- [About](https://www.globalelitecrew.com/en/about): company background, QMS definition (ISO 9001:2015), TQM assessment methodology, competitive advantages, quality culture principles.
+- [Services](https://www.globalelitecrew.com/en/services): detailed preparation services - ISO 27020:2019 orthodontic devices, ISO/IEC 27001 ISMS, ISO/IEC 17020 inspection bodies accreditation, WRAP certification, GOTS organic textiles, SEDEX exam prep, Inditex audit prep, BSCI exam prep.
+- [Contact](https://www.globalelitecrew.com/en/contact-us): contact form, phone numbers, office address, map.
 
 ## Key facts
 
@@ -29,5 +29,5 @@ You are welcome to crawl every page of this site — see robots.txt which explic
 
 ## Languages
 
-- [English](https://globalelitecrew.com/en/)
-- [العربية](https://globalelitecrew.com/ar/) — right-to-left layout
+- [English](https://www.globalelitecrew.com/en/)
+- [العربية](https://www.globalelitecrew.com/ar/) — right-to-left layout

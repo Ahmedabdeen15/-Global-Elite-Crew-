@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import Script from "next/script";
-import { Cairo, Montserrat, Outfit } from "next/font/google";
 import { notFound } from "next/navigation";
 import { getDictionary } from "@/i18n";
 import { isLocale, localeDirection, sitePaths } from "@/i18n/config";
@@ -9,25 +8,8 @@ import { JsonLd, professionalServiceSchema } from "@/lib/schema";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { site } from "@/lib/site";
+import { cairo, montserrat, outfit } from "../fonts";
 import "../globals.css";
-
-const montserrat = Montserrat({
-  subsets: ["latin"],
-  variable: "--font-montserrat",
-  display: "swap",
-});
-
-const outfit = Outfit({
-  subsets: ["latin"],
-  variable: "--font-outfit",
-  display: "swap",
-});
-
-const cairo = Cairo({
-  subsets: ["arabic", "latin"],
-  variable: "--font-cairo",
-  display: "swap",
-});
 
 export const metadata: Metadata = {
   // Required anchor for every canonical/OG URL built across locales.
@@ -45,6 +27,8 @@ export function generateStaticParams() {
     { locale: "ar" },
   ];
 }
+
+export const dynamicParams = false;
 
 export default async function LocaleLayout({
   children,
