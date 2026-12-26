@@ -3,8 +3,8 @@ export const site = {
   name: "Global Elite Crew",
   legalName: "Global Elite Crew For Consultation",
   domain: "globalelitecrew.com",
-  /** Canonical origin - apex domain standardized across all SEO surfaces. */
-  url: "https://globalelitecrew.com",
+  /** Canonical origin - www host is the production redirect destination. */
+  url: "https://www.globalelitecrew.com",
 
   logo: "/images/logo.png",
   email: "ghada_esmat@globalelitecrew.com",

@@ -1,4 +1,5 @@
 import { sitePaths } from "../config";
+import { notFoundCopy } from "../not-found";
 
 /** Global chrome copy: SEO metadata, navigation, footer. */
 export const common = {
@@ -47,6 +48,7 @@ export const common = {
   },
 
   skipToContent: "Skip to main content",
+  notFound: notFoundCopy,
 
   footer: {
     brandLine1: "Global Elite Crew",
@@ -62,6 +64,7 @@ export const common = {
     socialAriaLabel: "Social media",
     facebookAria: "Facebook",
     linkedinAria: "LinkedIn",
+    whatsappAria: "WhatsApp",
     xAria: "X (Twitter)",
   },
 } as const;

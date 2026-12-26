@@ -19,6 +19,9 @@ const LEGACY_REDIRECTS = [
 const nextConfig: NextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
+  experimental: {
+    globalNotFound: true,
+  },
   async redirects() {
     return LEGACY_REDIRECTS.map(({ source, destination }) => ({
       source,

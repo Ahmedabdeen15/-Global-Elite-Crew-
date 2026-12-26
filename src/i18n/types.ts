@@ -37,6 +37,25 @@ export interface FooterCopy {
   xAria: string;
 }
 
+export interface NotFoundCopy {
+  statusLabel: string;
+  heading: string;
+  arabicHeading: string;
+  description: string;
+  homeAction: string;
+  contactAction: string;
+  brandLabel: string;
+  brandTagline: string;
+  destinationsHeading: string;
+  destinationsDescription: string;
+  destinations: readonly {
+    title: string;
+    subtitle: string;
+    description: string;
+    href: string;
+  }[];
+}
+
 export interface CommonDictionary {
   seo: {
     siteName: string;
@@ -47,6 +66,7 @@ export interface CommonDictionary {
   nav: { ariaLabel: string; links: readonly NavLink[] };
   localeSwitcher: { ariaLabel: string; targetLabel: string };
   skipToContent: string;
+  notFound: NotFoundCopy;
   footer: FooterCopy;
 }
 

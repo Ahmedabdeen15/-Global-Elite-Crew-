@@ -1,6 +1,6 @@
 # Global Elite Crew — Marketing & Landing Site
 
-Production site for **Global Elite Crew For Consultation**, a Total Quality Management (TQM) and ISO/certification-preparation consultancy based in Alexandria, Egypt → [globalelitecrew.com](https://globalelitecrew.com)
+Production site for **Global Elite Crew For Consultation**, a Total Quality Management (TQM) and ISO/certification-preparation consultancy based in Alexandria, Egypt → [globalelitecrew.com](https://www.globalelitecrew.com)
 
 Refactored from a static HTML/Bootstrap/jQuery site into **Next.js 16 (App Router) + TypeScript strict + Tailwind CSS v4**, deployed on **Vercel**. The original codebase is archived untouched under [`old-code/`](./old-code) for reference.
 
@@ -11,7 +11,7 @@ This is a landing page at heart — search visibility is a first-class feature:
 | Surface | Implementation |
 |---|---|
 | Metadata | Per-page unique EN/AR titles & descriptions via `buildMetadata()` (`src/lib/seo.ts`) |
-| Canonical | Every page pins `https://globalelitecrew.com/<locale>/<path>` |
+| Canonical | Every page pins `https://www.globalelitecrew.com/<locale>/<path>` |
 | Hreflang | `en`, `ar` and `x-default` alternates on every page **and** inside `sitemap.xml` |
 | Robots | `src/app/robots.ts` — allows all, explicitly welcomes GPTBot / OAI-SearchBot / ClaudeBot / PerplexityBot / Google-Extended |
 | Sitemap | Auto-generated at `src/app/sitemap.ts` with per-URL hreflang alternates |
@@ -59,7 +59,7 @@ See [`AGENTS.md`](./AGENTS.md) for the full map and conventions — including po
 1. Remove GitHub Pages from this repo (Settings → Pages) — the CNAME flow is retired; the CNAME file only survives inside `old-code/`.
 2. Import the repository in Vercel; framework preset auto-detects Next.js.
 3. Add the environment variables above in Project Settings.
-4. Point `globalelitecrew.com` DNS at Vercel (apex A record + `www` CNAME) and add both domains to the project; apex is canonical.
+4. Point `globalelitecrew.com` DNS at Vercel (apex A record + `www` CNAME) and add both domains to the project; `www` is canonical.
 
 ## Contact facts used across the site
 

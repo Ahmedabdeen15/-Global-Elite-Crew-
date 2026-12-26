@@ -1,4 +1,5 @@
 import { sitePaths } from "../config";
+import { notFoundCopy } from "../not-found";
 
 /** النسخة العربية من نصوص الواجهة العامة والميتا. */
 export const common = {
@@ -47,6 +48,7 @@ export const common = {
   },
 
   skipToContent: "الانتقال إلى المحتوى الرئيسي",
+  notFound: notFoundCopy,
 
   footer: {
     brandLine1: "Global Elite Crew",
